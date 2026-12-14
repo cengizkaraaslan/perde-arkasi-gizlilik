@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Perde Arkası — Gizlilik Politikası</title>
+<title>Perde Arkası — Privacy Policy / Gizlilik Politikası</title>
 <style>
   :root { color-scheme: light dark; }
   body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; line-height: 1.7;
@@ -15,11 +15,122 @@
   code { background: #f0f0f0; padding: 1px 6px; border-radius: 4px; font-size: 14px; }
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
+  .lang { margin: 18px 0 8px; }
+  .lang a { margin-right: 14px; font-weight: 600; text-decoration: none; }
+  .hidden { display: none; }
 </style>
 </head>
 <body>
+  <div class="lang">
+    <a href="#en" onclick="setLang('en');return false;">🇬🇧 English</a>
+    <a href="#tr" onclick="setLang('tr');return false;">🇹🇷 Türkçe</a>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section id="en">
+  <h1>Privacy Policy</h1>
+  <p class="muted">Perde Arkası app · Last updated: 14 December 2026</p>
+
+  <p>This privacy policy explains how the <strong>Perde Arkası</strong> mobile application ("App") collects,
+  uses and protects user data. By using the App you agree to this policy.</p>
+
+  <h2>1. Data We Collect</h2>
+  <ul>
+    <li><strong>Account information:</strong> when you sign in with Google, your name, email address and
+      profile photo.</li>
+    <li><strong>Profile information:</strong> the nickname (alias) you choose, gender, date of birth / age,
+      short bio and optional profile photos.</li>
+    <li><strong>Photos (optional):</strong> photos you upload to your profile or share in chats/calls. They are
+      stored in secure cloud storage and are shown to others only as the App's "curtain" rules allow.</li>
+    <li><strong>Messages:</strong> text messages you send to your friends/matches are stored on our servers so
+      they can be delivered.</li>
+    <li><strong>Location (optional):</strong> your approximate location, to show an approximate city/distance to
+      the other person during a call. If you do not grant permission, location is not used.</li>
+    <li><strong>Notification token:</strong> your device's push token, to send you call/match notifications
+      (Firebase Cloud Messaging).</li>
+    <li><strong>Usage data:</strong> in-app activity such as matches, friendships, diamond balance, purchases,
+      call durations and which screens are used — to provide and improve the service.</li>
+    <li><strong>Error logs:</strong> when the App fails, the error message, device/app version and recent app
+      steps (never call audio or message content) — only to fix bugs.</li>
+  </ul>
+
+  <h2>2. Voice and Video Calls</h2>
+  <p>Voice/video calls are made <strong>directly between devices (P2P/WebRTC)</strong> where possible; when a
+  direct connection is not possible, an encrypted relay server or a real-time voice service may be used.
+  Call audio and video are <strong>never recorded or stored</strong> by us. The voice-mask (voice changer)
+  feature processes your voice in real time and does not store it.</p>
+
+  <h2>3. Device Permissions</h2>
+  <ul>
+    <li><strong>Microphone:</strong> for voice calls, voice rooms and voice features.</li>
+    <li><strong>Camera:</strong> for video calls and taking a profile photo.</li>
+    <li><strong>Photos/media:</strong> to choose a profile photo or an image to share; only the images you
+      choose are uploaded.</li>
+    <li><strong>Location (optional):</strong> see above.</li>
+    <li><strong>Notifications and full-screen call alerts:</strong> to show incoming calls even when the phone
+      is locked.</li>
+    <li><strong>Contacts:</strong> the App does <strong>not</strong> read your contact list. When you invite a
+      friend, the system contact picker opens and only the contact you select is used to prepare an invitation
+      SMS on your device.</li>
+  </ul>
+  <p>All permissions can be revoked at any time in your device settings.</p>
+
+  <h2>4. How We Use Data</h2>
+  <ul>
+    <li>To match you with other users and set up calls.</li>
+    <li>Under the "Curtain" system, your real name/photo is not shown to the other person without mutual
+      consent; until the curtain is lifted only your alias is visible.</li>
+    <li>To send you call, match and friendship notifications.</li>
+    <li>To process in-app purchases (diamonds) and keep your balance.</li>
+    <li>To keep the service safe and prevent abuse and fake accounts.</li>
+  </ul>
+
+  <h2>5. Optional Smart Features</h2>
+  <ul>
+    <li><strong>Message translation:</strong> if you tap translate, only that message text is sent to a
+      translation service.</li>
+    <li><strong>AI reply / conversation suggestions:</strong> if you use these features, the relevant message
+      text is sent to an AI service to generate a suggestion. Call audio is never sent to AI services.</li>
+  </ul>
+
+  <h2>6. Third-Party Services</h2>
+  <p>The App uses the services below; their own privacy policies apply:</p>
+  <ul>
+    <li><strong>Google Sign-In</strong> — authentication</li>
+    <li><strong>Firebase Cloud Messaging (Google)</strong> — push notifications</li>
+    <li><strong>Google Play Billing</strong> — in-app purchases (we do not receive your card details)</li>
+    <li><strong>Real-time voice services (WebRTC relay / Agora)</strong> — call connectivity and voice mask</li>
+    <li><strong>Translation and AI services</strong> — only when you use the optional features above</li>
+    <li><strong>Server, database and cloud storage hosting</strong> — your data is stored on secure servers</li>
+  </ul>
+  <p>We do <strong>not sell</strong> your data and do not share it with third parties for advertising.</p>
+
+  <h2>7. Data Retention and Deletion</h2>
+  <p>Your data is kept as long as your account is active. To have your account and all related data
+  deleted, contact us at the email address below. Your request is processed within a reasonable time
+  (except records we must keep by law, e.g. purchase records).</p>
+
+  <h2>8. Age Requirement</h2>
+  <p>Perde Arkası is for users aged <strong>18 and over</strong>. The App is not intended for anyone under
+  18 and we do not knowingly collect data from minors.</p>
+
+  <h2>9. Security</h2>
+  <p>We take reasonable technical and administrative measures to protect your data (encrypted connections,
+  access restrictions). However, no internet transmission is 100% secure.</p>
+
+  <h2>10. Changes</h2>
+  <p>We may update this policy from time to time. For significant changes we will notify you in the App or
+  on this page.</p>
+
+  <h2>11. Contact</h2>
+  <p>For privacy questions or data deletion requests:
+  <br /><strong>Email:</strong> <a href="mailto:gcconnection@yandex.com"><code>gcconnection@yandex.com</code></a></p>
+  </section>
+
+  <!-- ===================== TÜRKÇE ===================== -->
+  <section id="tr" class="hidden">
   <h1>Gizlilik Politikası</h1>
-  <p class="muted">Perde Arkası uygulaması · Son güncelleme: 17 Haziran 2026</p>
+  <p class="muted">Perde Arkası uygulaması · Son güncelleme: 14 Aralık 2026</p>
 
   <p>Bu gizlilik politikası, <strong>Perde Arkası</strong> mobil uygulamasının ("Uygulama")
   kullanıcı verilerini nasıl topladığını, kullandığını ve koruduğunu açıklar. Uygulamayı
@@ -29,57 +140,103 @@
   <ul>
     <li><strong>Hesap bilgileri:</strong> Google ile giriş yaptığınızda adınız, e-posta adresiniz
       ve profil fotoğrafınız.</li>
-    <li><strong>Profil bilgileri:</strong> Belirlediğiniz takma ad (rumuz), cinsiyet, kısa biyografi
-      ve isteğe bağlı profil fotoğrafı.</li>
+    <li><strong>Profil bilgileri:</strong> Belirlediğiniz takma ad (rumuz), cinsiyet, doğum tarihi / yaş,
+      kısa biyografi ve isteğe bağlı profil fotoğrafları.</li>
+    <li><strong>Fotoğraflar (isteğe bağlı):</strong> Profilinize yüklediğiniz veya sohbet/görüşmede
+      paylaştığınız fotoğraflar. Güvenli bulut depolamada saklanır ve yalnızca uygulamanın "perde"
+      kurallarının izin verdiği ölçüde gösterilir.</li>
+    <li><strong>Mesajlar:</strong> Arkadaşlarınıza/eşleşmelerinize gönderdiğiniz yazılı mesajlar, iletilebilmesi
+      için sunucularımızda saklanır.</li>
     <li><strong>Konum (isteğe bağlı):</strong> Görüşmede karşı tarafa yaklaşık şehir/mesafe göstermek
       için yaklaşık konumunuz. İzin vermezseniz konum kullanılmaz.</li>
     <li><strong>Bildirim kimliği:</strong> Size çağrı/eşleşme bildirimi gönderebilmek için cihazınızın
       push token'ı (Firebase Cloud Messaging).</li>
-    <li><strong>Kullanım verileri:</strong> Eşleşme, arkadaşlık, elmas bakiyesi ve görüşme süreleri
-      gibi uygulama içi etkinlikler.</li>
+    <li><strong>Kullanım verileri:</strong> Eşleşme, arkadaşlık, elmas bakiyesi, satın almalar, görüşme süreleri
+      ve hangi ekranların kullanıldığı gibi uygulama içi etkinlikler — hizmeti sunmak ve iyileştirmek için.</li>
+    <li><strong>Hata kayıtları:</strong> Uygulama hata verdiğinde hata mesajı, cihaz/uygulama sürümü ve son
+      uygulama adımları (görüşme sesi veya mesaj içeriği asla) — yalnızca hataları düzeltmek için.</li>
   </ul>
 
   <h2>2. Sesli ve Görüntülü Görüşmeler</h2>
-  <p>Sesli/görüntülü görüşmeler cihazlar arasında <strong>doğrudan (P2P/WebRTC)</strong> gerçekleşir.
-  Görüşme ses veya görüntüsü <strong>tarafımızca kaydedilmez ve saklanmaz</strong>.</p>
+  <p>Sesli/görüntülü görüşmeler mümkün olduğunca cihazlar arasında <strong>doğrudan (P2P/WebRTC)</strong>
+  gerçekleşir; doğrudan bağlantı kurulamazsa şifreli aktarma sunucusu veya gerçek zamanlı ses hizmeti
+  kullanılabilir. Görüşme ses veya görüntüsü <strong>tarafımızca kaydedilmez ve saklanmaz</strong>.
+  Ses maskesi (ses değiştirme) özelliği sesinizi anlık işler, saklamaz.</p>
 
-  <h2>3. Verileri Nasıl Kullanırız</h2>
+  <h2>3. Cihaz İzinleri</h2>
+  <ul>
+    <li><strong>Mikrofon:</strong> Sesli görüşme, sesli odalar ve ses özellikleri için.</li>
+    <li><strong>Kamera:</strong> Görüntülü görüşme ve profil fotoğrafı çekmek için.</li>
+    <li><strong>Fotoğraflar/medya:</strong> Profil fotoğrafı veya paylaşılacak görsel seçmek için; yalnızca
+      seçtiğiniz görseller yüklenir.</li>
+    <li><strong>Konum (isteğe bağlı):</strong> Yukarıya bakın.</li>
+    <li><strong>Bildirimler ve tam ekran çağrı uyarısı:</strong> Telefon kilitliyken de gelen aramayı
+      gösterebilmek için.</li>
+    <li><strong>Rehber:</strong> Uygulama rehberinizi <strong>okumaz</strong>. Arkadaş davet ettiğinizde sistemin
+      kişi seçicisi açılır ve yalnızca seçtiğiniz kişi, cihazınızda davet SMS'i hazırlamak için kullanılır.</li>
+  </ul>
+  <p>Tüm izinleri cihaz ayarlarından istediğiniz zaman geri alabilirsiniz.</p>
+
+  <h2>4. Verileri Nasıl Kullanırız</h2>
   <ul>
     <li>Sizi diğer kullanıcılarla eşleştirmek ve görüşme kurmak için.</li>
     <li>"Perde" sistemi gereği, karşılıklı onay olmadan gerçek adınız/fotoğrafınız diğer tarafa
       gösterilmez; perde kalkana kadar yalnızca rumuzunuz görünür.</li>
     <li>Size çağrı, eşleşme ve arkadaşlık bildirimleri göndermek için.</li>
+    <li>Uygulama içi satın almaları (elmas) işlemek ve bakiyenizi tutmak için.</li>
     <li>Güvenliği sağlamak, kötüye kullanımı ve sahte hesapları önlemek için.</li>
   </ul>
 
-  <h2>4. Üçüncü Taraf Hizmetleri</h2>
+  <h2>5. İsteğe Bağlı Akıllı Özellikler</h2>
+  <ul>
+    <li><strong>Mesaj çevirisi:</strong> Çevir'e dokunursanız yalnızca o mesajın metni bir çeviri hizmetine
+      gönderilir.</li>
+    <li><strong>AI yanıt / sohbet önerileri:</strong> Bu özellikleri kullanırsanız ilgili mesaj metni öneri
+      üretmek için bir yapay zekâ hizmetine gönderilir. Görüşme sesi yapay zekâ hizmetlerine asla gönderilmez.</li>
+  </ul>
+
+  <h2>6. Üçüncü Taraf Hizmetleri</h2>
   <p>Uygulama aşağıdaki hizmetleri kullanır; bu hizmetlerin kendi gizlilik politikaları geçerlidir:</p>
   <ul>
     <li><strong>Google Sign-In</strong> — kimlik doğrulama</li>
     <li><strong>Firebase Cloud Messaging (Google)</strong> — push bildirim</li>
-    <li>Sunucu ve veritabanı barındırma hizmetleri (verileriniz güvenli sunucularda saklanır)</li>
+    <li><strong>Google Play Faturalandırma</strong> — uygulama içi satın alma (kart bilgileriniz bize ulaşmaz)</li>
+    <li><strong>Gerçek zamanlı ses hizmetleri (WebRTC aktarma / Agora)</strong> — görüşme bağlantısı ve ses maskesi</li>
+    <li><strong>Çeviri ve yapay zekâ hizmetleri</strong> — yalnızca yukarıdaki isteğe bağlı özellikleri kullanırsanız</li>
+    <li><strong>Sunucu, veritabanı ve bulut depolama barındırma</strong> — verileriniz güvenli sunucularda saklanır</li>
   </ul>
-  <p>Verilerinizi reklam amacıyla üçüncü taraflara <strong>satmayız</strong>.</p>
+  <p>Verilerinizi <strong>satmayız</strong> ve reklam amacıyla üçüncü taraflarla paylaşmayız.</p>
 
-  <h2>5. Veri Saklama ve Silme</h2>
+  <h2>7. Veri Saklama ve Silme</h2>
   <p>Verileriniz hesabınız aktif olduğu sürece saklanır. Hesabınızı ve ilişkili tüm verilerinizi
   silmemizi istemek için aşağıdaki e-posta adresinden bize ulaşabilirsiniz. Talebiniz makul süre
-  içinde işleme alınır.</p>
+  içinde işleme alınır (yasal olarak saklanması gereken kayıtlar, ör. satın alma kayıtları hariç).</p>
 
-  <h2>6. Yaş Sınırı</h2>
+  <h2>8. Yaş Sınırı</h2>
   <p>Perde Arkası <strong>18 yaş ve üzeri</strong> kullanıcılar içindir. 18 yaşından küçüklerin
-  uygulamayı kullanması amaçlanmamıştır.</p>
+  uygulamayı kullanması amaçlanmamıştır ve onlardan bilerek veri toplamayız.</p>
 
-  <h2>7. Güvenlik</h2>
+  <h2>9. Güvenlik</h2>
   <p>Verilerinizi korumak için makul teknik ve idari önlemler alırız (şifreli bağlantılar, erişim
   kısıtlamaları). Ancak hiçbir internet aktarımı %100 güvenli değildir.</p>
 
-  <h2>8. Değişiklikler</h2>
+  <h2>10. Değişiklikler</h2>
   <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama içinde veya bu
   sayfada bilgilendirme yaparız.</p>
 
-  <h2>9. İletişim</h2>
+  <h2>11. İletişim</h2>
   <p>Gizlilikle ilgili sorularınız veya veri silme talepleriniz için:
-  <br /><strong>E-posta:</strong> <code>cengiz7karaaslan@gmail.com</code></p>
+  <br /><strong>E-posta:</strong> <a href="mailto:gcconnection@yandex.com"><code>gcconnection@yandex.com</code></a></p>
+  </section>
+
+<script>
+  function setLang(l) {
+    document.getElementById('en').classList.toggle('hidden', l !== 'en');
+    document.getElementById('tr').classList.toggle('hidden', l !== 'tr');
+    document.documentElement.lang = l;
+    history.replaceState(null, '', '#' + l);
+  }
+  if (location.hash === '#tr' || (!location.hash && (navigator.language || '').toLowerCase().startsWith('tr'))) setLang('tr');
+</script>
 </body>
 </html>
